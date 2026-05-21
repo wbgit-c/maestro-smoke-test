@@ -1,0 +1,11 @@
+# Local dev / manual reference. The Maestro generates its own compose
+# YAML at deploy time from the workspace's deploy_target_config — this
+# file is only for `docker compose up` on your machine.
+services:
+  app:
+    image: ghcr.io/${GH_OWNER:-nc6dev}/maestro-smoke-test:latest
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_VERSION=local
+    restart: unless-stopped

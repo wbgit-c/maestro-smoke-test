@@ -1,0 +1,10 @@
+{
+  "name": "maestro-smoke-test",
+  "version": "0.1.0",
+  "description": "Smoke-test target for the Orchestrer Maestro release pipeline.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true
+}
